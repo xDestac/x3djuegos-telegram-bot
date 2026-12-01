@@ -1,6 +1,6 @@
 # Bot de Telegram RSS para 3DJuegos (`@x3Djuegos`)
 
-Lee el feed RSS de 3DJuegos (`https://www.3djuegos.com/universo/rss/rss.php`) cada 15 minutos mediante GitHub Actions y publica las noticias nuevas en el canal `@x3Djuegos` con previsualización grande y Vista Rápida automática de Telegram.
+Lee el feed RSS de 3DJuegos (`https://www.3djuegos.com/feedburner.xml`) cada 15 minutos mediante GitHub Actions y publica las noticias nuevas en el canal `@x3Djuegos` con previsualización grande y Vista Rápida automática de Telegram.
 
 ## Configuración rápida en GitHub
 

@@ -8,7 +8,7 @@ import feedparser
 import requests
 
 HISTORY_FILE = Path(__file__).parent / "historial.json"
-DEFAULT_RSS_URL = "https://www.3djuegos.com/universo/rss/rss.php"
+DEFAULT_RSS_URL = "https://www.3djuegos.com/feedburner.xml"
 DEFAULT_CHAT_ID = "@x3Djuegos"
 USER_AGENT = "x3DjuegosTelegramBot/1.0 (+https://t.me/x3Djuegos)"
 MAX_HISTORY_ITEMS = 500
