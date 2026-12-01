@@ -1,6 +1,6 @@
 # Contexto del proyecto: Bot RSS 3DJuegos → Telegram
 
-- **Repositorio privado en GitHub:** `https://github.com/xDestac/x3djuegos-telegram-bot`
+- **Repositorio público en GitHub:** `https://github.com/xDestac/x3djuegos-telegram-bot` (Actions ilimitado)
 - **Carpeta local:** `C:\Users\Julian\.gemini\antigravity\scratch\x3djuegos-telegram-bot`
 - **Canal de Telegram:** `@x3Djuegos` (`https://t.me/x3Djuegos`), con grupo de comentarios vinculado («Dejar un comentario» automático).
 - **Feed RSS:** `https://www.3djuegos.com/universo/rss/rss.php`
