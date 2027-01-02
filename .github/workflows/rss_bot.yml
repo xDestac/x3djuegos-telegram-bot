@@ -8,9 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: x3djuegos-rss-bot
+  cancel-in-progress: false
+
 jobs:
   run-bot:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Descargar repositorio
@@ -39,5 +44,6 @@ jobs:
           git add historial.json
           if ! git diff --cached --quiet; then
             git commit -m "Actualizar historial de noticias enviadas"
+            git pull --rebase origin main
             git push
           fi
